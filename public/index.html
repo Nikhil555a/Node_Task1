@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Registration - Assignment</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+  <div class="container">
+    <h1>Registration Form</h1>
+
+    <form id="userForm" novalidate>
+      <div class="row">
+        <div class="col">
+          <label>First Name</label>
+          <input type="text" name="firstName" required />
+        </div>
+        <div class="col">
+          <label>Last Name</label>
+          <input type="text" name="lastName" required />
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="col">
+          <label>Mobile (10 digits)</label>
+          <input type="text" name="mobile" maxlength="10" required />
+        </div>
+        <div class="col">
+          <label>Email</label>
+          <input type="email" name="email" required />
+        </div>
+      </div>
+
+      <fieldset class="address">
+        <legend>Address</legend>
+        <input type="text" name="address[street]" placeholder="Street" />
+        <div class="row">
+          <div class="col">
+            <input type="text" name="address[city]" placeholder="City" />
+          </div>
+          <div class="col">
+            <input type="text" name="address[state]" placeholder="State" />
+          </div>
+        </div>
+        <input type="text" name="address[country]" placeholder="Country" />
+      </fieldset>
+
+      <div class="row">
+        <div class="col">
+          <label>Login ID (8 alphanumeric)</label>
+          <input type="text" name="loginId" maxlength="8" required />
+        </div>
+        <div class="col">
+          <label>Password</label>
+          <input type="password" name="password" required />
+        </div>
+      </div>
+
+      <!-- <div class="meta">
+        <small>Creation Time and Last Updated handled by server.</small>
+      </div> -->
+
+      <div class="actions">
+        <button class="btn primary" type="submit">Save</button>
+        <a class="btn ghost" href="display.html">View Users</a>
+      </div>
+
+      <div id="message" class="message" role="status" aria-live="polite"></div>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

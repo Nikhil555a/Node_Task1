@@ -1,0 +1,133 @@
+/* General reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, sans-serif;
+  background: #f4f6f9;
+  color: #333;
+  line-height: 1.6;
+  padding: 20px;
+}
+
+/* Container */
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  background: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+.container:hover {
+  transform: translateY(-3px);
+}
+
+/* Headings */
+h1 {
+  margin-bottom: 20px;
+  text-align: center;
+  color: #222;
+}
+
+/* Buttons */
+.btn {
+  display: inline-block;
+  padding: 10px 18px;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 500;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  margin: 10px 0;
+}
+
+.btn.ghost {
+  background: transparent;
+  border: 2px solid #007bff;
+  color: #007bff;
+}
+.btn.ghost:hover {
+  background: #007bff;
+  color: #fff;
+  box-shadow: 0 3px 8px rgba(0,123,255,0.4);
+}
+
+/* Table */
+.users-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  overflow-x: auto;
+}
+
+.users-table thead {
+  background: #007bff;
+  color: #fff;
+}
+
+.users-table th,
+.users-table td {
+  padding: 12px 15px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+/* Hover row effect */
+.users-table tbody tr {
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+.users-table tbody tr:hover {
+  background: #f1f9ff;
+  transform: scale(1.01);
+}
+
+/* Muted text */
+.muted {
+  margin-top: 15px;
+  text-align: center;
+  color: #666;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .users-table thead {
+    display: none;
+  }
+
+  .users-table,
+  .users-table tbody,
+  .users-table tr,
+  .users-table td {
+    display: block;
+    width: 100%;
+  }
+
+  .users-table tr {
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 10px;
+    background: #fafafa;
+  }
+
+  .users-table td {
+    text-align: right;
+    padding-left: 50%;
+    position: relative;
+  }
+
+  .users-table td::before {
+    content: attr(data-label);
+    position: absolute;
+    left: 15px;
+    width: 45%;
+    font-weight: 600;
+    text-align: left;
+    color: #333;
+  }
+}
